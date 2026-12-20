@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Emily</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="" class="hover-line">About Me</a>
+        <a href="" class="hover-line">Projects</a>
+    </nav>
+    <section id="intro">
+        <div class="left">
+            <div class="command">
+                <span class="char">></span>
+                <h1>
+                   <span id="typed-text"></span>
+                </h1>
+            </div>
+            <h2>Computer Science student <span class="accent">@Purdue University</span></h2>
+            <p>I started teaching myself coding and haven't stopped since. I love turning ideas into something you can see, click, and use. <br>
+                Lately I've been focusing on Web Development, but I look forward to exploring different paths in CS.
+            </p>
+            <p>Scroll or use the terminal to the right to learn more about me!</p>
+        </div>
+        <div class="right">
+            <div class="terminal">
+                <div class="header">
+                    <span class="red dot"></span>
+                    <span class="yellow dot"></span>
+                    <span class="green dot"></span>
+                    ~/emily
+                </div>
+                <div id="text">
+                    <div id="top">
+                        <p id="command">emily@dev:~$ cat instruction.txt</p>
+                        <p>Click the "cd" options to navigate to certain parts of the page!</p>
+                    </div>
+                    <div id="commands">
+                        <p id="commandInput">emily@dev:~$<span id="terminalCommand"></span><span class="cursor">|</span></p>
+                        <div id="commandOptions">
+                            <button id="cdAbout">cd aboutMe</button>
+                            <button id="cdSkills">cd skills</button>
+                            <button id="cdProjects">cd projects</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h1>Projects</h1>
+        <div id="projectsSection">
+            <div class="card">
+                <img src="assets/battleship.png" alt="Image of battleship game">
+                <div class="content">
+                    <div class="header">Battleship</div>
+                    <div class="description">This will be more fleshed out later but I just want to see how this looks in general especially when it wraps which is why I am typing so much unnecessary stuff.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="main.js"></script>
+</html>
