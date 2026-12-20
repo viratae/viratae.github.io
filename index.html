@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Emily</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b8659964f9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 <body>
     <nav>
@@ -42,8 +44,8 @@
                         <p id="commandInput">emily@dev:~$<span id="terminalCommand"></span><span class="cursor">|</span></p>
                         <div id="commandOptions">
                             <button id="cdAbout">cd aboutMe</button>
-                            <button id="cdSkills">cd skills</button>
                             <button id="cdProjects">cd projects</button>
+                            <button id="cdSkills">cd skills</button>
                         </div>
                     </div>
                 </div>
@@ -54,11 +56,175 @@
         <h1>Projects</h1>
         <div id="projectsSection">
             <div class="card">
+                <img src="assets/fnath.png" alt="Image of Five Nights at the Hackathon game starting screen">
+                <div class="content">
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/five-nights-at-the-hackathon"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                        <a href="https://viratae.github.io/five-nights-at-the-hackathon/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">🔌 Five Nights at the Hackathon</div>
+                    <p class="description">A horror game built for students to practice coding under pressure and scary ambience.</p>
+                    <div class="bar">
+                        <div class="tag">JavaScript</div>
+                        <div class="tag">HTML</div>
+                        <div class="tag">CSS</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/neuralNetwork.jpg" alt="Image of brain scan in blue">
+                <div class="content">
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/j-space-reasoning"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">💭 J-Space Reasoning</div>
+                    <p class="description">Researched the impact of interventions on the intermediate step of the model's J-Space. Performed swap and removal experiments.</p>
+                    <div class="bar">
+                        <div class="tag">ML</div>
+                        <div class="tag">Python</div>
+                        <div class="tag">PyTorch</div>
+                        <div class="tag">Google Colab</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
                 <img src="assets/battleship.png" alt="Image of battleship game">
                 <div class="content">
-                    <div class="header">Battleship</div>
-                    <div class="description">This will be more fleshed out later but I just want to see how this looks in general especially when it wraps which is why I am typing so much unnecessary stuff.</div>
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/battleship"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                        <a href="https://viratae.github.io/battleship/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">⚓️ Battleship</div>
+                    <p class="description">A browser version of the classic game Battleship focused on modular architecture, intuitive UI, and intelligent computer AI.</p>
+                    <div class="bar">
+                        <div class="tag">JavaScript</div>
+                        <div class="tag">HTML</div>
+                        <div class="tag">CSS</div>
+                    </div>
                 </div>
+            </div>
+            <div class="card">
+                <img src="assets/betterWeather.png" alt="Image of weather app showing New York's Weather">
+                <div class="content">
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/weather"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                        <a href="https://viratae.github.io/weather/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">🌤️ Better Weather</div>
+                    <p class="description">Better Weather displays what you need in a single snapshot using Visual Crossing API. No scrolling, extra searching, or confusing navigation</p>
+                    <div class="bar">
+                        <div class="tag">JavaScript</div>
+                        <div class="tag">HTML</div>
+                        <div class="tag">CSS</div>
+                        <div class="tag">REST API</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/lyrimix.png" alt="Image of Lyrimix app interface">
+                <div class="content">
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/lyrimix"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                        <a href="https://viratae.github.io/lyrimix/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">🎶 Lyrimix</div>
+                    <p class="description">Lyrimix is a customizable way to visualize lyrics and words. By simply pressing different keys, users are able to control the timing, color, and display of their chosen words. Great for lyric videos and other forms of media!</p>
+                    <div class="bar">
+                        <div class="tag">JavaScript</div>
+                        <div class="tag">HTML</div>
+                        <div class="tag">CSS</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/rankAnything.png" alt="Image of Rank Anything app interface">
+                <div class="content">
+                    <div class="bar right">
+                        <a href="https://github.com/viratae/rankAnything"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
+                        <a href="https://viratae.github.io/rankAnything/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
+                    </div>
+                    <div class="header">🏆 Rank Anything</div>
+                    <p class="description">Rank Anything eliminates the limitation of pre-built ranker apps. Users can input their own list and rank anything using an efficient merge-sort algorithm.</p>
+                    <div class="bar">
+                        <div class="tag">JavaScript</div>
+                        <div class="tag">HTML</div>
+                        <div class="tag">CSS</div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </section>
+    <section id="skills">
+        <h1>Skills</h1>
+        <h2>Web</h2>
+        <div class="skillWrapper">
+             <div class="skill-card">
+                <i class="devicon-react-plain colored"></i>
+                <span>React</span>
+                <span class="tag">Learning</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-css3-plain colored"></i>
+                <span>CSS</span>
+            </div>
+        </div>
+        <h2>Languages</h2>
+        <div class="skillWrapper">
+            <div class="skill-card">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+            </div>
+           
+            <div class="skill-card">
+                <i class="devicon-java-plain colored"></i>
+                <span>Java</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-python-plain colored"></i>
+                <span>Python</span>
+                <span class="tag">Learning</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-r-plain colored"></i>
+                <span>R</span>
+                <span class="tag">Learning</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-c-plain colored"></i>
+                <span>C</span>
+                <span class="tag">Learning</span>
+            </div>
+            
+        </div>
+        <h2>Tools/Technologies</h2>
+        <div class="skillWrapper">
+            <div class="skill-card">
+                <i class="devicon-vscode-plain colored"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-git-plain colored"></i>
+                <span>Git</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-jupyter-plain colored"></i>
+                <span>Jupyter Notebook</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-webpack-plain colored"></i>
+                <span>Webpack</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-jest-plain colored"></i>
+                <span>Jest</span>
+            </div>
+            <div class="skill-card">
+                <i class="devicon-notion-plain colored"></i>
+                <span>Notion</span>
             </div>
         </div>
     </section>
