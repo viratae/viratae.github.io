@@ -3,6 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
+html {
+  scroll-behavior: smooth;
+}
 :root { 
     --background-main: rgb(15, 15, 23);
     --gradient-1: rgb(43, 87, 244);
@@ -109,19 +112,22 @@ section {
     padding: 10px 15px;
     background-color: rgba(21, 21, 21, 0.614);
 }
+#terminalCommand {
+    color: rgba(128, 128, 128, 0.612);
+}
 .dot {
     width: 12px;
     height: 12px;
     border-radius: 50%; 
     display: inline-block
 }
-#header .green {
+.header .green {
     background-color: rgb(37, 186, 37);
 }
-#header .yellow {
+.header .yellow {
     background-color: rgb(217, 184, 36);
 }
-#header .red {
+.header .red {
     background-color: rgb(209, 50, 50);
 }
 #commandOptions {
@@ -300,11 +306,24 @@ nav a {
 }
 
 .skill-card:hover {
-    transition: all .3s;
+    transition: all .25s;
     transform: translateY(-4px);
     box-shadow:
     0 0 12px rgba(56, 187, 248, 0.65),
     0 0 28px rgba(56, 181, 248, 0.35);
+}
+#footer {
+    border-top: 1px solid var(--gradient-1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text);
+    padding: 30px clamp(20px, 10vw, 200px);
+    font-family: monospace;
+}
+#footer i {
+    font-size: 2rem;
+    margin-left: 10px;
 }
 .hover-line {
   position: relative;

@@ -10,8 +10,9 @@
 </head>
 <body>
     <nav>
-        <a href="" class="hover-line">About Me</a>
-        <a href="" class="hover-line">Projects</a>
+        <a href="#intro" class="hover-line">About Me</a>
+        <a href="#projects" class="hover-line">Projects</a>
+        <a href="#skills" class="hover-line">Skills</a>
     </nav>
     <section id="intro">
         <div class="left">
@@ -37,15 +38,15 @@
                 </div>
                 <div id="text">
                     <div id="top">
-                        <p id="command">emily@dev:~$ cat instruction.txt</p>
-                        <p>Click the "cd" options to navigate to certain parts of the page!</p>
+                        <p id="command">emily@dev:~$ <span id="oldCommand">cat instruction.txt</span></p>
+                        <p id="commandOutput">Click the "cd" options to navigate to certain parts of the page!</p>
                     </div>
                     <div id="commands">
-                        <p id="commandInput">emily@dev:~$<span id="terminalCommand"></span><span class="cursor">|</span></p>
+                        <p id="commandInput">emily@dev:~$ <span id="terminalCommand"></span><span class="cursor">|</span></p>
                         <div id="commandOptions">
-                            <button id="cdAbout">cd aboutMe</button>
-                            <button id="cdProjects">cd projects</button>
-                            <button id="cdSkills">cd skills</button>
+                            <a href="#intro"><button id="cdAbout">cd aboutMe</button></a>
+                            <a href="#projects"><button id="cdProjects">cd projects</button></a>
+                            <a href="#skills"><button id="cdSkills">cd skills</button></a>
                         </div>
                     </div>
                 </div>
@@ -128,7 +129,7 @@
                         <a href="https://viratae.github.io/lyrimix/"><i class="fa-solid fa-link" style="color: #c5c5c5;"></i></a>
                     </div>
                     <div class="header">🎶 Lyrimix</div>
-                    <p class="description">Lyrimix is a customizable way to visualize lyrics and words. By simply pressing different keys, users are able to control the timing, color, and display of their chosen words. Great for lyric videos and other forms of media!</p>
+                    <p class="description">Lyrimix is a customizable way to visualize lyrics and words. By simply pressing different keys, users are able to control the timing, color, and display of their chosen words!</p>
                     <div class="bar">
                         <div class="tag">JavaScript</div>
                         <div class="tag">HTML</div>
@@ -226,6 +227,13 @@
                 <i class="devicon-notion-plain colored"></i>
                 <span>Notion</span>
             </div>
+        </div>
+    </section>
+    <section id="footer">
+        <div class="left">Made with HTML, CSS, and JS | © virate 2026</div>
+        <div class="right">
+            <a href="https://github.com/viratae/viratae.github.io"><i class="fa-solid fa-code" style="color: #c5c5c5;"></i></a>
+            <a href="https://github.com/viratae"><i class="fa-brands fa-github" style="color: #c5c5c5;"></i></a>
         </div>
     </section>
 </body>
