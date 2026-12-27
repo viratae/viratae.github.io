@@ -32,13 +32,13 @@ function setOldCommand(command) {
     commandOutput.textContent = "";
 }
 cdAbout.addEventListener('mouseenter', () => {
-    setCommand("cd about")
+    setCommand("cd aboutMe")
 });
 cdAbout.addEventListener('mouseleave', () => {
     clearCommand();
 });
 cdAbout.addEventListener('click', () => {
-    setOldCommand("cd about");
+    setOldCommand("cd aboutMe");
 });
 
 cdProjects.addEventListener('mouseenter', () => {
